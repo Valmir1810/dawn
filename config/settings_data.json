@@ -129,6 +129,10 @@
     "cart_color_scheme": "scheme-1",
     "customer_account_menu": "customer-account-main-menu",
     "tib_waitlist": true,
+    "tib_waitlist_button": "Jetzt vormerken – 15 % sichern",
+    "tib_waitlist_heading": "Bald erhältlich · 15 % Frühbucher-Rabatt",
+    "tib_waitlist_text": "Unsere erste Kollektion entsteht gerade. Merken Sie sich Ihr Wunschprodukt jetzt unverbindlich vor: Sie erfahren es als Erste, sobald es verfügbar ist – und erhalten 15 % Frühbucher-Rabatt auf Ihre erste Bestellung. Kostenlos und ohne Kaufverpflichtung.",
+    "tib_waitlist_success": "Vielen Dank! Ihr 15 % Frühbucher-Rabatt ist reserviert. Wir melden uns per E-Mail, sobald Ihr Wunschprodukt verfügbar ist.",
     "sections": {
       "main-password-header": {
         "type": "main-password-header",
