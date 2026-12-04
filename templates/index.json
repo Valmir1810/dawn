@@ -47,14 +47,14 @@
           "type": "item",
           "settings": {
             "icon": "return",
-            "text": "14 Tage Rückgabe"
+            "text": "Unverbindlich vormerken"
           }
         },
         "t4": {
           "type": "item",
           "settings": {
             "icon": "card",
-            "text": "Sicher bezahlen mit Karte"
+            "text": "15 % Frühbucher-Rabatt"
           }
         }
       },
